@@ -160,3 +160,7 @@ body.catalog-video-open{overflow:hidden}
 /* v0.3.24: three readable paragraphs in the About section */
 .about .about-description p{margin:0;color:#334b64;line-height:2}
 .about .about-description p+p{margin-top:1em}
+
+/* v0.3.27: separate the homepage catalog CTA from the flyer panel */
+.hero-catalog-wrap > .button.button-primary{margin-top:28px}
+@media(max-width:720px){.hero-catalog-wrap > .button.button-primary{margin-top:22px}}
