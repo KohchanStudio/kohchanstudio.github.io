@@ -12,6 +12,7 @@ window.catalogVideoUrls = {
   "Crafted Sweets": "https://www.youtube.com/watch?v=DWggSSX2ZNU",
   "HUNDRED": "https://www.youtube.com/shorts/mUlcrajY9K0",
   "FOLD": "https://www.youtube.com/shorts/-PI3qi4oKWo",
+  "BALANCE": "https://www.youtube.com/shorts/oTwCApqBTb4",
   "酒帖": "https://www.youtube.com/shorts/Ki7HIiciozc",
   "おさんぽみっけ": "https://www.youtube.com/shorts/xNNIfGFngAk",
   "Lingo Hunt": "https://www.youtube.com/shorts/m_MEM2IBbps",

@@ -189,7 +189,7 @@ const catalogItems = [
     "en": "Keep the scales balanced with numbers.",
     "image": "balance.webp",
     "symbol": "⚖",
-    "ios": "",
+    "ios": "https://apps.apple.com/app/balance-number-puzzle/id6839945277",
     "android": "https://play.google.com/store/apps/details?id=com.kohchanstudio.balance",
     "priority": true,
     "genres": [
