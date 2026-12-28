@@ -202,3 +202,18 @@ body.catalog-video-open{overflow:hidden}
 /* v0.3.35: center catalog card titles, descriptions and genre tags */
 .catalog-card .catalog-card-body > h2,.catalog-card .catalog-desc{text-align:center;}
 .catalog-card .catalog-tags{justify-content:center;}
+
+/* v0.3.36: discreet external media links below catalog store badges */
+.catalog-media-coverage{margin-top:10px;text-align:center;font-size:12px;line-height:1.6;color:var(--muted);overflow-wrap:anywhere}
+.catalog-media-coverage a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+.catalog-media-coverage a:hover,.catalog-media-coverage a:focus-visible{color:var(--navy)}
+
+/* v0.3.37: inline supported languages (no additional caption row) */
+.catalog-languages{display:inline-flex;flex:0 0 auto;align-items:center;gap:4px;color:var(--muted);font-size:10px;font-weight:600;line-height:1.3;white-space:nowrap}
+.catalog-language-globe{display:inline-block;position:relative;width:11px;height:11px;border:1px solid currentColor;border-radius:50%;flex:none}
+.catalog-language-globe::before{content:"";position:absolute;inset:-1px 2px;border:1px solid currentColor;border-radius:50%}
+.catalog-language-globe::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid currentColor;transform:translateY(-50%)}
+.flyer-meta{display:flex;align-items:center;justify-content:space-between;gap:5px;min-width:0}
+.flyer-meta .flyer-genre{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.catalog-card .catalog-tags{align-items:center;column-gap:5px}
+@media(max-width:600px){.flyer-meta{gap:3px}.flyer-meta .catalog-languages{font-size:9px;gap:3px}.flyer-meta .catalog-language-globe{width:10px;height:10px}}

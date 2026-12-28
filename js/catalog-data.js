@@ -1,6 +1,7 @@
 const catalogItems = [
   {
     "name": "Samurai Drama",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Action",
     "ja": "和風の世界を舞台にしたドット絵ゲーム。",
@@ -17,6 +18,7 @@ const catalogItems = [
   },
   {
     "name": "Samurai Mission",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Action",
     "ja": "アクションゲーム。",
@@ -33,6 +35,7 @@ const catalogItems = [
   },
   {
     "name": "七並べ",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Card",
     "ja": "定番のトランプゲーム。",
@@ -48,6 +51,7 @@ const catalogItems = [
   },
   {
     "name": "ババ抜き",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Card",
     "ja": "定番のトランプゲーム。",
@@ -63,6 +67,7 @@ const catalogItems = [
   },
   {
     "name": "神経衰弱",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Card",
     "ja": "カードゲーム。",
@@ -78,6 +83,10 @@ const catalogItems = [
   },
   {
     "name": "ぶたのしっぽ",
+    "languages": ["ja", "en"],
+    "mediaCoverage": [
+      { "ja": "Apple Geek LABO", "en": "Apple Geek LABO", "url": "https://apple-geeks.com/ko-chan-studio-62857" }
+    ],
     "type": "game",
     "genre": "Card",
     "ja": "気軽に楽しめるトランプゲーム。",
@@ -93,6 +102,7 @@ const catalogItems = [
   },
   {
     "name": "31",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Card",
     "ja": "トランプのカードゲーム。",
@@ -108,6 +118,7 @@ const catalogItems = [
   },
   {
     "name": "Card Golf Classic Tour",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Card",
     "ja": "カードゲーム。",
@@ -123,6 +134,7 @@ const catalogItems = [
   },
   {
     "name": "Gin Rummy",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Card",
     "ja": "ジンラミーを楽しむカードゲーム。",
@@ -138,6 +150,7 @@ const catalogItems = [
   },
   {
     "name": "Crafted Sweets",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Puzzle",
     "ja": "スイーツが登場するカジュアルゲーム。",
@@ -153,6 +166,7 @@ const catalogItems = [
   },
   {
     "name": "HUNDRED",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Puzzle",
     "ja": "数字を組み合わせて遊ぶパズル。",
@@ -168,6 +182,7 @@ const catalogItems = [
   },
   {
     "name": "FOLD",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Puzzle",
     "ja": "折って数字を合わせ、10を作るパズル。",
@@ -183,6 +198,7 @@ const catalogItems = [
   },
   {
     "name": "BALANCE",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Puzzle",
     "ja": "天秤のバランスを保つ数字パズル。",
@@ -198,6 +214,7 @@ const catalogItems = [
   },
   {
     "name": "酒帖",
+    "languages": ["ja"],
     "type": "app",
     "genre": "Lifestyle",
     "ja": "日本酒との出会いを記録するアプリ。",
@@ -213,6 +230,7 @@ const catalogItems = [
   },
   {
     "name": "おさんぽみっけ",
+    "languages": ["ja", "en"],
     "type": "app",
     "genre": "Lifestyle",
     "ja": "散歩中の発見を記録するアプリ。",
@@ -228,6 +246,7 @@ const catalogItems = [
   },
   {
     "name": "Lingo Hunt",
+    "languages": ["ja", "en"],
     "type": "app",
     "genre": "Lifestyle",
     "ja": "英語の単語を楽しむゲームアプリ。",
@@ -243,6 +262,10 @@ const catalogItems = [
   },
   {
     "name": "Wonderful Island",
+    "languages": ["ja", "en"],
+    "mediaCoverage": [
+      { "ja": "アプリゲット", "en": "AppGet", "url": "https://appget.com/appli/view/75525/" }
+    ],
     "type": "game",
     "genre": "Simulation",
     "ja": "シミュレーションゲーム。",
@@ -258,6 +281,7 @@ const catalogItems = [
   },
   {
     "name": "Fruit Packing & Puzzles",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Puzzle",
     "ja": "パズルゲーム。",
@@ -274,6 +298,7 @@ const catalogItems = [
   },
   {
     "name": "Make English words.",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Casual",
     "ja": "カジュアルゲーム。",
@@ -290,6 +315,7 @@ const catalogItems = [
   },
   {
     "name": "Samurai Run",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Action",
     "ja": "アクションゲーム。",
@@ -306,6 +332,7 @@ const catalogItems = [
   },
   {
     "name": "Samurai Attack",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Action",
     "ja": "ドット絵のアクションゲーム。",
@@ -322,6 +349,7 @@ const catalogItems = [
   },
   {
     "name": "スピード",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Card",
     "ja": "カードゲーム。",
@@ -337,6 +365,7 @@ const catalogItems = [
   },
   {
     "name": "Professional ババ抜き",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Card",
     "ja": "カードゲーム。",
@@ -352,6 +381,7 @@ const catalogItems = [
   },
   {
     "name": "Tenbo Match",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Puzzle",
     "ja": "点棒を使ったパズルゲーム。",
@@ -367,6 +397,7 @@ const catalogItems = [
   },
   {
     "name": "Balcony Lab",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Simulation",
     "ja": "動物が登場するカジュアルゲーム。",
@@ -382,6 +413,7 @@ const catalogItems = [
   },
   {
     "name": "Sakumotsu Match",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Puzzle",
     "ja": "パズルゲーム。",
@@ -398,6 +430,7 @@ const catalogItems = [
   },
   {
     "name": "SAKUPUYO",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Puzzle",
     "ja": "カラフルなキャラクターのパズルゲーム。",
@@ -414,6 +447,7 @@ const catalogItems = [
   },
   {
     "name": "喫茶ソリティア",
+    "languages": ["ja", "en"],
     "type": "game",
     "genre": "Card",
     "ja": "カードゲーム。",
@@ -428,3 +462,23 @@ const catalogItems = [
     ]
   }
 ];
+
+// Shared language indicator for the home pickup cards and the app catalog.
+function createCatalogLanguageLabel(item,lang){
+  const codes={ja:'JP',en:'EN'};
+  const names={ja:{ja:'日本語',en:'英語'},en:{ja:'Japanese',en:'English'}};
+  const languages=item.languages||[];
+  const label=document.createElement('span');
+  label.className='catalog-languages';
+  const globe=document.createElement('span');
+  globe.className='catalog-language-globe';
+  globe.setAttribute('aria-hidden','true');
+  const text=document.createElement('span');
+  text.textContent=languages.map(code=>codes[code]||code.toUpperCase()).join(' / ');
+  const full=(lang==='ja'?'対応言語：':'Supported languages: ')+languages.map(code=>names[lang][code]||code).join(lang==='ja'?'、':', ');
+  label.setAttribute('role','img');
+  label.setAttribute('aria-label',full);
+  label.title=full;
+  label.append(globe,text);
+  return label;
+}
